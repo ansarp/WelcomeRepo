@@ -1,6 +1,6 @@
 FROM eclipse-temurin:21-jdk
 
-COPY target/welcomeApp.jar usr/app/
+COPY target/welcomeApp.jar /usr/app/
 
 WORKDIR usr/app
 
