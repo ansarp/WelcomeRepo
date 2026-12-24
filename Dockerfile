@@ -4,4 +4,4 @@ COPY target/welcomeApp.jar usr/app/
 
 WORKDIR usr/app
 
-ENTRYPOINT ["java","- jar","welcomeApp.jar"]
+ENTRYPOINT ["java","-jar","welcomeApp.jar"]
