@@ -1,7 +1,7 @@
 FROM eclipse-temurin:21-jdk
 
-COPY target/welcomeApp.jar /usr/app/
+COPY target/WelcomeApp.jar /usr/app/
 
 WORKDIR /usr/app
 
-ENTRYPOINT ["java","-jar","welcomeApp.jar"]
+ENTRYPOINT ["java","-jar","WelcomeApp.jar"]
